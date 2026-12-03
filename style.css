@@ -1,0 +1,555 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    width: 86.4rem;
+    height: 5rem;
+    background-color: rgb(16, 17, 89);
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav {
+    width: 86.4rem;
+    height: 20rem;
+    background-color: rgb(16, 17, 89);
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.rasm1 {
+    width: 20rem;
+    margin-top: -2.5rem;
+    margin-left: 2.5rem;
+    border-radius: 15px;
+
+}
+
+.title {
+    margin-right: 26rem;
+    margin-top: 2rem;
+    font-size: 1.5rem;
+    color: white;
+    margin-left: 2rem;
+}
+
+
+#btn {
+    word-spacing: 0.1rem;
+    font-size: 1.4rem;
+    padding: 0.5rem;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(106, 48, 132);
+    border-radius: 2rem;
+    transition: 0.2s;
+}
+
+
+
+#btn:hover {
+    background-color: blue;
+}
+
+
+#btn:active {
+    background-color: rgb(49, 0, 183);
+    transform: scale(0.95) translateY(2px);
+    box-shadow: inset 0 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+.btn {
+    margin-top: 4rem;
+    font-size: 0.7rem;
+}
+
+.tugma {
+    font-size: 1.5rem;
+    line-height: 2rem;
+
+
+}
+
+.bir {
+    padding: 10px;
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+
+}
+
+/* .salom12 {
+    color: rgb(150, 41, 34);
+    font-size: 3em;
+    
+} */
+
+
+.matn {
+    font-size: 2rem;
+    color: white;
+    margin-left: 2.5rem;
+}
+
+.men {
+    width: 86.4rem;
+    height: 18rem;
+    background-color: aliceblue;
+    text-align: left;
+    display: flex;
+    padding-top: 2rem;
+    padding-left: 2rem;
+}
+
+body {
+    background-color: rgb(171, 193, 231);
+}
+
+.matn1 {
+    width: 40rem;
+    height: 15rem;
+    text-align: left;
+    background-color: aliceblue;
+    color: black;
+    border-right: 2px solid #ddd;
+    padding-right: 20px;
+    padding-top: 2rem;
+
+}
+
+.mening {
+    margin-left: 2rem;
+    margin-top: 2rem;
+}
+
+#rasmt {
+    width: 10rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    margin-left: 2rem;
+}
+
+
+#axborot {
+    background-color: aliceblue;
+    width: 18rem;
+    height: 18rem;
+    border-radius: 20px;
+    margin-left: 68rem;
+    padding-left: 2.3em;
+}
+
+#rasm2 {
+    width: 10rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    margin-left: 2rem;
+}
+
+#box {
+    background-color: aliceblue;
+    width: 18rem;
+    height: 18rem;
+    border-radius: 20px;
+    margin-left: 48rem;
+    margin-top: -18rem;
+    padding-left: 2.5rem;
+
+}
+
+#box1 {
+    width: 10rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    margin-left: 1.8rem;
+}
+
+#box2 {
+    background-color: aliceblue;
+    width: 18rem;
+    height: 18rem;
+    border-radius: 20px;
+    margin-left: 28rem;
+    margin-top: -18rem;
+    padding-left: 2.4rem;
+}
+
+#box3 {
+    margin-top: -10rem;
+    font-size: 2.5rem;
+    margin-left: 2rem;
+}
+
+#box5 {
+    margin-top: 10rem;
+    margin-left: 5rem;
+    padding-top: 2rem;
+}
+
+#box4 {
+    width: 86.4rem;
+    height: 11rem;
+    background-color: aliceblue;
+
+}
+
+#box6 {
+    width: 15rem;
+    height: 10.9rem;
+    background-color: aliceblue;
+    margin-left: 30rem;
+    margin-top: -2.3rem;
+    padding-top: 1rem;
+    padding-left: 1rem;
+}
+
+#box7 {
+    margin-top: 3rem;
+}
+
+.line {
+    height: 90px;
+    width: 1px;
+    background-color: black;
+}
+
+.box {
+    width: 86.4rem;
+    height: 6rem;
+    background-color: rgb(17, 17, 76);
+    /* position: fixed; */
+    /* bottom: 0em; */
+    padding-top: -3rem;
+}
+
+.box1 {
+    padding-left: 34rem;
+    padding-top: 3rem;
+    font-size: 1rem;
+}
+
+.box2 {
+    padding-left: 70rem;
+    font-size: 1rem;
+    padding-top: -2rem;
+    border-radius: 5px 15px;
+    margin-top: -0.5rem;
+    margin-left: 9rem;
+}
+
+.box4 {
+    font-size: 1rem;
+    margin-top: -2rem;
+    border-radius: 5px 15px;
+
+}
+
+#salom12 {
+    color: blueviolet;
+    font-size: 2rem;
+}
+
+
+.yuqoriga {
+    font-size: 2rem;
+    background-color: brown;
+    color: white;
+    border-radius: 10px;
+    margin-top: -2rem;
+    text-decoration: none;
+}
+
+
+.h2 {
+    font-size: 2rem;
+}
+
+.bo {
+    margin-top: -0.3rem;
+    font-size: 1.5rem;
+    margin-right: -43rem;
+    margin-left: 43rem;
+}
+
+.bog {
+    text-decoration: none;
+
+}
+
+/* Responsive layout */
+body {
+    overflow-x: hidden;
+}
+
+.navbar,
+.nav,
+.men,
+#box4,
+.box {
+    width: 100%;
+}
+
+.navbar {
+    align-items: center;
+    height: auto;
+    min-height: 5rem;
+    flex-wrap: wrap;
+    padding: 0.75rem 0;
+}
+
+.tugma {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.nav {
+    align-items: center;
+    height: auto;
+    min-height: 20rem;
+}
+
+.title {
+    margin-right: 3rem;
+}
+
+.men {
+    height: auto;
+    min-height: 18rem;
+}
+
+.xizmat {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 18rem));
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem;
+}
+
+.xizmat #box3 {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    margin: 0 0 1rem;
+    text-align: center;
+}
+
+#axborot,
+#box,
+#box2 {
+    grid-row: 2;
+    margin: 0;
+}
+
+#axborot {
+    grid-column: 3;
+}
+
+#box {
+    grid-column: 2;
+}
+
+#box2 {
+    grid-column: 1;
+}
+
+#box4 {
+    height: auto;
+    min-height: 11rem;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    padding: 1.5rem 5%;
+}
+
+#box5 {
+    margin: 0;
+    padding: 0;
+}
+
+#box6 {
+    width: auto;
+    height: auto;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.bo {
+    margin: 0;
+}
+
+#box7 {
+    margin-top: 0;
+}
+
+.box {
+    height: auto;
+    min-height: 6rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem 5%;
+    color: white;
+}
+
+.box1 {
+    padding: 0;
+    text-align: center;
+}
+
+.box2 {
+    margin: 0;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        justify-content: center;
+        gap: 0.5rem;
+        text-align: center;
+    }
+
+    .logo {
+        width: 100%;
+    }
+
+    .matn {
+        margin-left: 0;
+    }
+
+    .tugma {
+        justify-content: center;
+        font-size: 1.1rem;
+    }
+
+    .bir {
+        margin: 4px;
+    }
+
+    .nav {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 2rem 1rem;
+        gap: 1.5rem;
+    }
+
+    .rasm1 {
+        width: min(18rem, 80vw);
+        margin: 0;
+    }
+
+    .title {
+        margin: 0;
+        font-size: 1.25rem;
+    }
+
+    .btn {
+        margin-top: 1.5rem;
+    }
+
+    .men {
+        flex-direction: column;
+        padding: 1.5rem;
+    }
+
+    .matn1 {
+        width: 100%;
+        height: auto;
+        border-right: 0;
+        border-bottom: 2px solid #ddd;
+        padding: 1rem 0 1.5rem;
+    }
+
+    .mening {
+        margin: 1.5rem 0 0;
+    }
+
+    .xizmat {
+        grid-template-columns: repeat(2, minmax(0, 18rem));
+    }
+
+    #axborot,
+    #box,
+    #box2 {
+        grid-row: auto;
+        grid-column: auto;
+    }
+
+    #box2 {
+        grid-column: 1 / -1;
+        justify-self: center;
+    }
+
+    #box4 {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        text-align: center;
+    }
+
+    #box6 {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 560px) {
+    .tugma {
+        width: 100%;
+    }
+
+    .bir {
+        padding: 6px;
+        font-size: 1rem;
+    }
+
+    #salom12 {
+        font-size: 1.5rem;
+    }
+
+    .men {
+        padding: 1.25rem;
+    }
+
+    .xizmat {
+        grid-template-columns: 1fr;
+        padding: 1.25rem;
+    }
+
+    #axborot,
+    #box,
+    #box2 {
+        grid-column: 1;
+        width: min(18rem, 100%);
+        justify-self: center;
+    }
+
+    #box3 {
+        font-size: 2rem;
+    }
+
+    #box4 {
+        padding: 2rem 1rem;
+    }
+
+    .bo {
+        font-size: 1.2rem;
+    }
+
+    .box {
+        flex-direction: column;
+    }
+
+    .yuqoriga {
+        display: inline-block;
+        font-size: 1.25rem;
+        padding: 0.35rem 0.75rem;
+    }
+}
